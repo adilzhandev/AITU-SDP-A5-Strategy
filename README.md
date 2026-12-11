@@ -1,5 +1,27 @@
+<div align="center">
 
-# Navigation System — Strategy Design Pattern
+# 🧭 Strategy Pattern — Navigation System
+
+**Car, walking and bicycle routing strategies switched at runtime.**
+
+Assignment 5 · *Software Design Patterns* · Astana IT University
+
+![Java](https://img.shields.io/badge/Java-17%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![pattern](https://img.shields.io/badge/pattern-Strategy-8A2BE2?style=for-the-badge)
+![dependencies](https://img.shields.io/badge/dependencies-none-success?style=for-the-badge)
+
+![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-SDP-A5-Strategy?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-SDP-A5-Strategy?style=flat-square)
+
+[Project Overview](#project-overview) •
+[Technologies Used](#technologies-used) •
+[Features](#features) •
+[Project Structure](#project-structure) •
+[Strategy Pattern Architecture](#strategy-pattern-architecture) •
+[Mathematical Calculations](#mathematical-calculations)
+
+</div>
+
+---
 
 ## Project Overview
 
@@ -399,3 +421,11 @@ The project also demonstrates important object-oriented programming concepts, in
 **Programming Language:** Java 17
 
 **Academic Year:** 2026–2027
+
+---
+
+<div align="center">
+
+**[Adilzhan Kuandykov](https://github.com/adilzhandev)** · SE-2526 · Astana IT University
+
+</div>

@@ -10,7 +10,7 @@ Assignment 5 · *Software Design Patterns* · Astana IT University
 ![pattern](https://img.shields.io/badge/pattern-Strategy-8A2BE2?style=for-the-badge)
 ![dependencies](https://img.shields.io/badge/dependencies-none-success?style=for-the-badge)
 
-![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-SDP-A5-Strategy?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-SDP-A5-Strategy?style=flat-square)
+![Last commit](https://img.shields.io/github/last-commit/adilzhandev/strategy-pattern-navigation?style=flat-square) ![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/strategy-pattern-navigation?style=flat-square)
 
 [Project Overview](#project-overview) •
 [Technologies Used](#technologies-used) •
